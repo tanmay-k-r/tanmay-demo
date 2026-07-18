@@ -1,3 +1,4 @@
 # tanmay-demo
+
 This is my first Git Repository.
-Author - Tanmay Kumar
+Author - Tanmay (IIT BHU)
